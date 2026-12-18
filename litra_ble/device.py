@@ -35,6 +35,7 @@ VENDOR_ID = 0x046D
 # Known Litra product ids mapped to their protocol model. USB ids per the litra
 # projects; 0xB903 is the Beam LX over Bluetooth.
 PRODUCT_PROFILES = {
+    0xB901: "beam",     # Litra Beam (BLE)
     0xB903: "beam_lx",  # Beam LX (BLE)
     0xC903: "beam_lx",  # Beam LX (USB)
     0xC901: "beam",     # Litra Beam (USB)
